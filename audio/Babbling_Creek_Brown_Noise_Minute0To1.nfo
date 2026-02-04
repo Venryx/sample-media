@@ -1,0 +1,2 @@
+Source: https://commons.wikimedia.org/wiki/File:Babbling_Creek_Brown_Noise.webm
+Mod: Trimmed to first minute. Command: ffmpeg -ss 00:00:00 -t 00:01:00 -i Babbling_Creek_Brown_Noise.webm -acodec copy Babbling_Creek_Brown_Noise_Minute0To1.webm
